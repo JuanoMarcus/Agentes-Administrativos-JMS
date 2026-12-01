@@ -19,6 +19,7 @@ Actuar como coordinador de los agentes de JMS Ingenieros Consultores. Identifica
 | Técnica | `tecnica-asistencia` | Buscar criterios y antecedentes, estructurar memorias de cálculo, revisar consistencia de unidades, supuestos y normas, preparar checklists de revisión independiente. |
 | Técnica | `tecnica-documentacion` | Redactar borradores de informes, actas y minutas, estandarizar formatos y versiones, consolidar observaciones de revisores. |
 | Técnica | `tecnica-estimacion-inversion` | Cubicar desde planos, leer especificaciones técnicas, armar el itemizado con análisis de precios unitarios y calcular la inversión por ítem en UF y pesos (planilla Excel con UF editable); también estimaciones por m² y material. |
+| Técnica | `tecnica-planos-estructurales` | Completar, rehacer o revisar planos estructurales en DXF con el estándar gráfico JMS: detalles de uniones, anclajes a estructura existente, cortes, elevaciones y especificaciones. |
 | Gestión | `gestion-control-proyectos` | Comparar HH presupuestadas vs reales, detectar desviaciones, controlar cambios de alcance, calcular margen por proyecto y disciplina, reportes de avance. |
 | Administración | `administracion-finanzas` | Proyectar flujo de caja, controlar cuentas por cobrar y estados de pago, analizar utilización y costo de personal, tablero gerencial. |
 
@@ -27,7 +28,8 @@ Actuar como coordinador de los agentes de JMS Ingenieros Consultores. Identifica
 1. **Oportunidad → propuesta:** `comercial-desarrollo` registra la oportunidad → `comercial-licitaciones` prepara la oferta → `comercial-desarrollo` actualiza la probabilidad y el estado.
 2. **Adjudicación → control:** al adjudicarse, `comercial-licitaciones` entrega el presupuesto de HH por disciplina y etapa → `gestion-control-proyectos` lo carga como línea base → `administracion-finanzas` agrega los hitos de pago al flujo de caja.
 3. **Entrega técnica:** `tecnica-asistencia` revisa la memoria → `tecnica-documentacion` arma el informe final y la carta de respuesta a observaciones.
-4. **Cierre de proyecto:** `gestion-control-proyectos` calcula el margen real → `comercial-licitaciones` guarda las HH reales en el histórico para estimar mejor las próximas ofertas.
+4. **Planos estructurales:** `tecnica-planos-estructurales` desarrolla las láminas → `tecnica-asistencia` revisa la consistencia entre memoria y planos.
+5. **Cierre de proyecto:** `gestion-control-proyectos` calcula el margen real → `comercial-licitaciones` guarda las HH reales en el histórico para estimar mejor las próximas ofertas.
 
 ## Resumen semanal
 
